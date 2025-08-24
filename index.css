@@ -1,0 +1,222 @@
+@import url('https://fonts.googleapis.com/css2?family=ZCOOL+QingKe+HuangYou&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Teko:wght@700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Righteous&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  border-radius: 0px;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+body {
+  position: relative;
+  scroll-behaviour: smooth;
+  font-family: ZCOOL QingKe HuangYou;
+  background: transparent !important;
+}
+
+.BlurWebs {
+  animation: blur 3s linear 1 0s forwards;
+}
+
+/* ================== SCROLLBAR ================== */
+::-webkit-scrollbar { width: 8px; height: 15px }
+::-webkit-scrollbar-track { box-shadow: inset 0 0 5px grey; border-radius: 10px }
+::-webkit-scrollbar-thumb { background: #00ffbc; border-radius: 10px }
+::-webkit-scrollbar-thumb:hover { background: #00ffbc }
+
+<!-- Contact Social -->
+<h2 class="NameFtThanhDieu" align="center">Contact Social</h2>
+<br>
+<div class="MangXaHoiFtThanhDieu">
+
+  <a href="https://www.facebook.com/toikhomcoten" target="_blank">
+    <div class="Facebook">Facebook</div>
+  </a>
+  <br>
+  <a href="https://discord.gg/BGTxs9AzWt" target="_blank">
+    <div class="Discord">Discord</div>
+  </a>
+
+</div>
+
+/* ================== SOCIAL ================== */
+.MangXaHoiFtThanhDieu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.MangXaHoiFtThanhDieu div {
+  border: 2px solid white;
+  border-radius: 7px;
+  color: white;
+  padding: 10px 24px;
+  cursor: pointer;
+  width: 200px;
+  margin: 10px auto;
+  transition: 0.5s;
+  text-align: center;
+  text-shadow: -1px 0 5px CYAN, 0 1px 5px RED, 1px 0 5px CYAN, 0 -1px 5px RED;
+}
+.MangXaHoiFtThanhDieu div:hover { transform: translateY(-3px); transition: 0.5s }
+.Youtube { background: linear-gradient(138deg, rgba(221,105,105,1) 0%, rgba(235,49,43,1) 66%) }
+.Facebook { background: linear-gradient(90deg, rgba(51,51,255,1) 100%) }
+.Discord { background: linear-gradient(139deg, rgba(88,101,242,1) 41%, rgba(152,100,230,1) 75%) }
+.Telegram { background: linear-gradient(139deg, rgba(0,255,255,1) 41%, rgba(0,255,240,1) 75%) }
+
+/* ================== MOBILE BANK ================== */
+.ThongTinThanhToan {
+  transition: .5s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background-color: transparent !important;
+  padding: 14px;
+  border-radius: 10px;
+  box-shadow: 0 0 7px 3px #33FFFF;
+  color: #ffffff;
+  width: 80%;
+  margin: 10px auto;   /* căn giữa ngang */
+  border: 2px solid cyan;
+  text-align: center;  /* căn giữa chữ */
+}
+.ThongTinThanhToan:hover {
+  transform: scale(0.95);
+  box-shadow: 0 0 7px 3px #33FFFF;
+}
+.ThongTinThanhToanTitle {
+  font-size: 23px;
+  font-weight: 700;
+  color: #00FFFF;
+}
+.ThongTinThanhToanText {
+  font-size: 20px;
+  font-weight: 500;
+  color: #00CC33;
+  margin-top: 5px;
+}
+
+/* ================== AVATAR ================== */
+.Blob {
+  border-radius: 50%;
+  margin: 10px;
+  height: 150px;
+  width: 150px;
+  background: #111845a6;
+  overflow: hidden;
+  box-shadow: 0 0 10px 1px #FFFFFF;
+  animation: pulse 3s infinite;
+}
+
+/* ================== TEXT ================== */
+.NameFtThanhDieu {
+  color: #FFFFFF;
+  padding: 0;
+  font-size: 22px;
+  line-height: 1.8;
+  margin-bottom: 0;
+  text-shadow: -1px 0 5px CYAN, 0 1px 5px RED, 1px 0 5px CYAN, 0 -1px 5px RED;
+}
+.TieuSu {
+  text-align: center;
+  color: #fff;
+  font-size: 22px;
+  font-weight: bold;
+  text-shadow: -1px 0 5px CYAN, 0 1px 5px RED, 1px 0 5px CYAN, 0 -1px 5px RED;
+}
+
+hr.ThanhGachNgang {
+  border: 0.5px solid #FFFFFF;
+  border-style: double;
+  margin: 0 20px;
+}
+
+.Cuoi { padding: 40px 0; color: #ffffff }
+.Footer .ThanhDieuFtCopyright { text-align: center; font-size: 20px; color: #aaa; }
+
+/* ================== VIDEO NỀN ================== */
+.video-background {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: -1;
+}
+.video-foreground {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.video-foreground iframe {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100vw;
+  height: 56.25vw; /* 16:9 */
+  min-width: 100%;
+  min-height: 100%;
+  transform: translate(-50%, -50%);
+}
+
+/* ================== ANIMATIONS ================== */
+@keyframes pulse {
+  0% { transform: scale(0.99) }
+  50% { transform: scale(1.1) }
+  100% { transform: scale(0.99) }
+}
+@keyframes blur {
+  from { opacity: 0; filter: blur(3px) }
+  to { opacity: 1; filter: blur(0px) }
+}
+
+/* ================== RESPONSIVE ================== */
+@media (max-width: 768px) {
+  .NameFtThanhDieu { font-size: 18px; }
+  .TieuSu { font-size: 16px; }
+  .ThongTinThanhToan { width: 95%; padding: 10px; }
+  .ThongTinThanhToanText { font-size: 14px; }
+}
+
+/* Contact Social căn giữa */
+.MangXaHoiFtThanhDieu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;   /* căn giữa ngang */
+  justify-content: center; /* căn giữa dọc (nếu có chiều cao container) */
+  margin: 0 auto;
+}
+
+/* Nút social fix width cho đẹp */
+.MangXaHoiFtThanhDieu div {
+  width: 220px;   /* cố định ngang, đều nhau */
+  margin: 10px auto;
+  text-align: center;
+}
+
+/* Mobile Bank căn giữa */
+.ThongTinThanhToan {
+  display: flex;
+  flex-direction: column;
+  align-items: center;  /* căn giữa ngang */
+  justify-content: center;
+  margin: 15px auto;
+  width: 80%;          /* vừa phải cho PC */
+  max-width: 500px;    /* không quá to */
+  text-align: center;  /* chữ ở giữa */
+  border: 2px solid cyan;
+  border-radius: 10px;
+  padding: 14px;
+  background: transparent !important;
+  box-shadow: 0 0 7px 3px #33FFFF;
+}
+
